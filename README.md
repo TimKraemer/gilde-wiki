@@ -68,3 +68,7 @@ The Guild / Die Gilde / Europa 1400 © THQ Nordic AB, Schweden. © 2002 JoWooD P
 Name, Marken und Grafik gehören dem Rechteinhaber. Die Bilder hier stammen aus der Goldfassung und zeigen nur, wovon eine Zeile handelt. Sie stehen unter keiner freien Lizenz, bitte nicht weiterverwenden. Der Hinweis steht auch in jeder [Bilddatei](bilder/README.md).
 
 Das Wiki ersetzt das Spiel nicht. Der Text ist selbst geschrieben, auch dort, wo er sich auf die Handbücher stützt. Bist du Rechteinhaber und stört dich etwas, öffne bitte ein Issue.
+
+## Credits
+
+Idee und Projektleitung: Tim Krämer
