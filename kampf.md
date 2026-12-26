@@ -23,18 +23,18 @@ Es gewinnt, wessen Gegner alle tot, ohnmächtig oder geflohen sind oder aufgeben
 
 Die Trefferchance ist der Wert der Tabelle mal Kampftalent, bei vollem Talent also der ganze Wert. Der Schaden zählt in Prozent der Gesundheit.
 
-|  | Waffe | Trefferwert | Schaden | Besonderes |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Waffe | Trefferwert | Schaden | Besonderes |
 | --- | --- | ---: | ---: | --- |
 |  | Fäuste | 150 % | 2 bis 8 | |
 |  | Dolch | 120 % | 5 bis 20 | |
-| <img src="bilder/ding/342.png" width="32" alt=""> | Rapier | 95 % | 10 bis 15 | |
-| <img src="bilder/ding/344.png" width="32" alt=""> | Großschwert | 80 % | 20 bis 40 | |
-| <img src="bilder/ding/370.png" width="32" alt=""> | Schattendolch | 110 % | 5 bis 10 | der Feind sieht den Träger nur aus der Nähe |
-| <img src="bilder/ding/366.png" width="32" alt=""> | Giftdolch | 100 % | 5 bis 10 | vergiftet, der Schaden kommt noch zweimal |
-| <img src="bilder/ding/350.png" width="32" alt=""> | Pistole | 60 % | 5 bis 20 | 15 Schuss |
-| <img src="bilder/ding/352.png" width="32" alt=""> | Armbrust | 70 % | 10 bis 30 | 15 Schuss, größte Reichweite |
-| <img src="bilder/ding/372.png" width="32" alt=""> | Bombe | trifft immer | 0 bis 30 | 6 Stück, großer Umkreis, trifft auch eigene Leute |
-| <img src="bilder/ding/374.png" width="32" alt=""> | Topfgranate | trifft immer | 0 bis 30 | 6 Stück, wird geworfen, trifft auch eigene Leute |
+| <img src="bilder/ding/342.png" width="64" alt=""> | Rapier | 95 % | 10 bis 15 | |
+| <img src="bilder/ding/344.png" width="64" alt=""> | Großschwert | 80 % | 20 bis 40 | |
+| <img src="bilder/ding/370.png" width="64" alt=""> | Schattendolch | 110 % | 5 bis 10 | der Feind sieht den Träger nur aus der Nähe |
+| <img src="bilder/ding/366.png" width="64" alt=""> | Giftdolch | 100 % | 5 bis 10 | vergiftet, der Schaden kommt noch zweimal |
+| <img src="bilder/ding/350.png" width="64" alt=""> | Pistole | 60 % | 5 bis 20 | 15 Schuss |
+| <img src="bilder/ding/352.png" width="64" alt=""> | Armbrust | 70 % | 10 bis 30 | 15 Schuss, größte Reichweite |
+| <img src="bilder/ding/372.png" width="64" alt=""> | Bombe | trifft immer | 0 bis 30 | 6 Stück, großer Umkreis, trifft auch eigene Leute |
+| <img src="bilder/ding/374.png" width="64" alt=""> | Topfgranate | trifft immer | 0 bis 30 | 6 Stück, wird geworfen, trifft auch eigene Leute |
 
 - Unter fünf Prozent Gesundheit fällt ein Kämpfer um. Etwa die Hälfte stirbt, die anderen sind ohnmächtig und bleiben verwundet.
 - [Waffengift](gegenstaende.md#gebräue) erhöht den Schaden aller Hieb-, Stich- und Schusswaffen um ein Viertel.
@@ -48,11 +48,11 @@ Der Überfallene kämpft oder lässt einen Teil der Ladung zurück. Mit 10 % ent
 
 Ab dem Edelmann. Es steht neben dem gewöhnlichen Wohnsitz und beherbergt den [persönlichen Alchimisten](gegenstaende.md#der-persönliche-alchimist).
 
-| | Stufe | Kosten | Bauzeit | Neu möglich |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Stufe | Kosten | Bauzeit | Neu möglich |
 | --- | --- | ---: | ---: | --- |
-| <img src="bilder/haus/75.png" width="48" alt=""> | Domizil | 62.250 | 8 Runden | Alchimistenkammer |
-| <img src="bilder/haus/76.png" width="48" alt=""> | Burg | 27.285 | 4 Runden | Kanonenturm |
-| <img src="bilder/haus/77.png" width="48" alt=""> | Schloss | 38.085 | 4 Runden | Geheimkabinett |
+| <img src="bilder/haus/75.png" width="96" alt=""> | Domizil | 62.250 | 8 Runden | Alchimistenkammer |
+| <img src="bilder/haus/76.png" width="96" alt=""> | Burg | 27.285 | 4 Runden | Kanonenturm |
+| <img src="bilder/haus/77.png" width="96" alt=""> | Schloss | 38.085 | 4 Runden | Geheimkabinett |
 
 Burg und Schloss entstehen nur durch Ausbau der vorigen Stufe. Auf den Karten von London, Paris, Mailand und Madrid hat das Original keine Bauplätze dafür.
 

@@ -8,71 +8,71 @@ Gunst zählt in Punkten von −127 bis 127, zehn Punkte sind rund 4 % der Anzeig
 
 ## Ansehen
 
-|  | Gegenstand | Wirkung | Runden |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Gegenstand | Wirkung | Runden |
 | --- | --- | --- | ---: |
-| <img src="bilder/ding/341.png" width="32" alt=""> | Silberring | +10 % bei Ämtern der Stufen 1–3 | 3 |
-| <img src="bilder/ding/349.png" width="32" alt=""> | Kamm | +10 % bei Ämtern der Stufen 1–3 | 5 |
-| <img src="bilder/ding/343.png" width="32" alt=""> | Silberkette | +10 % bei Ämtern der Stufen 4–7 | 3 |
-| <img src="bilder/ding/351.png" width="32" alt=""> | Stab des Edelmanns | +8 % bei Ämtern der Stufen 4–7 | 4 |
-| <img src="bilder/ding/345.png" width="32" alt=""> | Goldkette | +7 % bei Ämtern der Stufen 8–9 | 3 |
-| <img src="bilder/ding/357.png" width="32" alt=""> | Diamant | +7 % bei Ämtern der Stufen 8–9 | 3 |
-| <img src="bilder/ding/358.png" width="32" alt=""> | Glücksstein | +15 % bei Ämtern der Stufen 8–9 | 1 |
-| <img src="bilder/ding/694.png" width="32" alt=""> | Goldgewirkte Schärpe | +5 % bei allen Ämtern, weitere 5 % bei Reichsämtern | 3 |
-| <img src="bilder/ding/359.png" width="32" alt=""> | Gedicht | +25 Punkte bei einer Person des anderen Geschlechts | sofort |
-| <img src="bilder/ding/553.png" width="32" alt=""> | Knochenarmreif | +25 Punkte bei einer Person des gleichen Geschlechts | sofort |
-| <img src="bilder/ding/368.png" width="32" alt=""> | Moschusduft | +20 Punkte bei drei Personen des anderen Geschlechts | sofort |
+| <img src="bilder/ding/341.png" width="64" alt=""> | Silberring | +10 % bei Ämtern der Stufen 1–3 | 3 |
+| <img src="bilder/ding/349.png" width="64" alt=""> | Kamm | +10 % bei Ämtern der Stufen 1–3 | 5 |
+| <img src="bilder/ding/343.png" width="64" alt=""> | Silberkette | +10 % bei Ämtern der Stufen 4–7 | 3 |
+| <img src="bilder/ding/351.png" width="64" alt=""> | Stab des Edelmanns | +8 % bei Ämtern der Stufen 4–7 | 4 |
+| <img src="bilder/ding/345.png" width="64" alt=""> | Goldkette | +7 % bei Ämtern der Stufen 8–9 | 3 |
+| <img src="bilder/ding/357.png" width="64" alt=""> | Diamant | +7 % bei Ämtern der Stufen 8–9 | 3 |
+| <img src="bilder/ding/358.png" width="64" alt=""> | Glücksstein | +15 % bei Ämtern der Stufen 8–9 | 1 |
+| <img src="bilder/ding/694.png" width="64" alt=""> | Goldgewirkte Schärpe | +5 % bei allen Ämtern, weitere 5 % bei Reichsämtern | 3 |
+| <img src="bilder/ding/359.png" width="64" alt=""> | Gedicht | +25 Punkte bei einer Person des anderen Geschlechts | sofort |
+| <img src="bilder/ding/553.png" width="64" alt=""> | Knochenarmreif | +25 Punkte bei einer Person des gleichen Geschlechts | sofort |
+| <img src="bilder/ding/368.png" width="64" alt=""> | Moschusduft | +20 Punkte bei drei Personen des anderen Geschlechts | sofort |
 
 Verschiedene Schmuckstücke zählen zusammen.
 
 ## Talente und Aktionspunkte
 
-|  | Gegenstand | Wirkung | Runden |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Gegenstand | Wirkung | Runden |
 | --- | --- | --- | ---: |
-| <img src="bilder/ding/360.png" width="32" alt=""> | Über Talente I | hebt ein zufälliges Talent | sofort |
-| <img src="bilder/ding/364.png" width="32" alt=""> | Über Talente II | hebt zwei zufällige Talente | sofort |
-| <img src="bilder/ding/354.png" width="32" alt=""> | Steinkreisel | hebt Handwerkskunst eines Kindes unter 12 | sofort |
-| <img src="bilder/ding/355.png" width="32" alt=""> | Steinsoldat | hebt Kampf eines Kindes unter 12 | sofort |
-| <img src="bilder/ding/356.png" width="32" alt=""> | Schiefertafel | hebt Rhetorik eines Kindes unter 12 | sofort |
-| <img src="bilder/ding/346.png" width="32" alt=""> | Gürtel der Metaphysik | +1 Stern Kampf | 3 |
-| <img src="bilder/ding/663.png" width="32" alt=""> | Flöte | +1 Stern Verhandeln und Rhetorik, −1 Nacht und Kampf | 1 |
-| <img src="bilder/ding/347.png" width="32" alt=""> | Gehstock | +1 AP jeden Morgen | 4 |
-| <img src="bilder/ding/371.png" width="32" alt=""> | Ausdauertrank | +2 AP | sofort |
-| <img src="bilder/ding/695.png" width="32" alt=""> | Zauberhut | 40 % Geld (1- bis 3-facher Preis des Huts), 40 % 3–6 AP, sonst nichts | bis 31 h später |
-| <img src="bilder/ding/664.png" width="32" alt=""> | Weidenrute | Betrieb arbeitet 10 % schneller | 1 |
-| <img src="bilder/ding/363.png" width="32" alt=""> | Handwerksurkunde | Betrieb arbeitet knapp 2 % schneller | 3 |
+| <img src="bilder/ding/360.png" width="64" alt=""> | Über Talente I | hebt ein zufälliges Talent | sofort |
+| <img src="bilder/ding/364.png" width="64" alt=""> | Über Talente II | hebt zwei zufällige Talente | sofort |
+| <img src="bilder/ding/354.png" width="64" alt=""> | Steinkreisel | hebt Handwerkskunst eines Kindes unter 12 | sofort |
+| <img src="bilder/ding/355.png" width="64" alt=""> | Steinsoldat | hebt Kampf eines Kindes unter 12 | sofort |
+| <img src="bilder/ding/356.png" width="64" alt=""> | Schiefertafel | hebt Rhetorik eines Kindes unter 12 | sofort |
+| <img src="bilder/ding/346.png" width="64" alt=""> | Gürtel der Metaphysik | +1 Stern Kampf | 3 |
+| <img src="bilder/ding/663.png" width="64" alt=""> | Flöte | +1 Stern Verhandeln und Rhetorik, −1 Nacht und Kampf | 1 |
+| <img src="bilder/ding/347.png" width="64" alt=""> | Gehstock | +1 AP jeden Morgen | 4 |
+| <img src="bilder/ding/371.png" width="64" alt=""> | Ausdauertrank | +2 AP | sofort |
+| <img src="bilder/ding/695.png" width="64" alt=""> | Zauberhut | 40 % Geld (1- bis 3-facher Preis des Huts), 40 % 3–6 AP, sonst nichts | bis 31 h später |
+| <img src="bilder/ding/664.png" width="64" alt=""> | Weidenrute | Betrieb arbeitet 10 % schneller | 1 |
+| <img src="bilder/ding/363.png" width="64" alt=""> | Handwerksurkunde | Betrieb arbeitet knapp 2 % schneller | 3 |
 
 ## Schutz und Gesundheit
 
-|  | Gegenstand | Wirkung | Runden |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Gegenstand | Wirkung | Runden |
 | --- | --- | --- | ---: |
-| <img src="bilder/ding/348.png" width="32" alt=""> | Schutzkreuz | entfernt Pamphlete gegen euch und hält neue ab | 3 |
-| <img src="bilder/ding/380.png" width="32" alt=""> | Fahnenbräu-Pilsener | keine Prügel, keine Entführung, kein Duell | 1 |
-| <img src="bilder/ding/693.png" width="32" alt=""> | Waffenrock | ein Viertel weniger Schaden im Duell | 6 |
-| <img src="bilder/ding/692.png" width="32" alt=""> | Lederwams | bei Prügeln nur 1 statt 2 AP weg | 5 |
-| <img src="bilder/ding/554.png" width="32" alt=""> | Schädelkerze | in der Hälfte der Fälle wird eine Straftat nicht festgehalten | 2 |
-| <img src="bilder/ding/558.png" width="32" alt=""> | Nekromantenrobe | die Richter mögen euch 10 % mehr und den Kläger 10 % weniger, die Strafe fällt eine Stufe milder aus. Nach dem Urteil sinkt ihr bei ihnen um 26 Punkte | 1 |
-| <img src="bilder/ding/691.png" width="32" alt=""> | Wollumhang | ein Viertel weniger Ansteckungen im Freien | 2 |
-| <img src="bilder/ding/367.png" width="32" alt=""> | Dartagnans Duft | trifft im Duell anderthalbmal so oft | 1 |
-| <img src="bilder/ding/656.png" width="32" alt=""> | Kristallkugel | verhindert böse Zufälle, im Original wirkungslos | 3 |
-| <img src="bilder/ding/382.png" width="32" alt=""> | Kräuterschnaps | heilt eine Krankheit | sofort |
-| <img src="bilder/ding/373.png" width="32" alt=""> | Elixier des Dr. Faustus | mit 34 % Chance ein Zehntel mehr Lebenskraft | sofort |
+| <img src="bilder/ding/348.png" width="64" alt=""> | Schutzkreuz | entfernt Pamphlete gegen euch und hält neue ab | 3 |
+| <img src="bilder/ding/380.png" width="64" alt=""> | Fahnenbräu-Pilsener | keine Prügel, keine Entführung, kein Duell | 1 |
+| <img src="bilder/ding/693.png" width="64" alt=""> | Waffenrock | ein Viertel weniger Schaden im Duell | 6 |
+| <img src="bilder/ding/692.png" width="64" alt=""> | Lederwams | bei Prügeln nur 1 statt 2 AP weg | 5 |
+| <img src="bilder/ding/554.png" width="64" alt=""> | Schädelkerze | in der Hälfte der Fälle wird eine Straftat nicht festgehalten | 2 |
+| <img src="bilder/ding/558.png" width="64" alt=""> | Nekromantenrobe | die Richter mögen euch 10 % mehr und den Kläger 10 % weniger, die Strafe fällt eine Stufe milder aus. Nach dem Urteil sinkt ihr bei ihnen um 26 Punkte | 1 |
+| <img src="bilder/ding/691.png" width="64" alt=""> | Wollumhang | ein Viertel weniger Ansteckungen im Freien | 2 |
+| <img src="bilder/ding/367.png" width="64" alt=""> | Dartagnans Duft | trifft im Duell anderthalbmal so oft | 1 |
+| <img src="bilder/ding/656.png" width="64" alt=""> | Kristallkugel | verhindert böse Zufälle, im Original wirkungslos | 3 |
+| <img src="bilder/ding/382.png" width="64" alt=""> | Kräuterschnaps | heilt eine Krankheit | sofort |
+| <img src="bilder/ding/373.png" width="64" alt=""> | Elixier des Dr. Faustus | mit 34 % Chance ein Zehntel mehr Lebenskraft | sofort |
 
 ## Gegen andere
 
-|  | Gegenstand | Wirkung | Runden |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Gegenstand | Wirkung | Runden |
 | --- | --- | --- | ---: |
-| <img src="bilder/ding/361.png" width="32" alt=""> | Haßtirade | zwei Personen sinken beieinander um 40 Punkte | sofort |
-| <img src="bilder/ding/365.png" width="32" alt=""> | Blume der Zwietracht | zwei Personen sinken beieinander um 25 Punkte | sofort |
-| <img src="bilder/ding/362.png" width="32" alt=""> | Brief aus Rom | das Opfer sinkt bei drei Amtsträgern um 20 Punkte | sofort |
-| <img src="bilder/ding/555.png" width="32" alt=""> | Hexerdokument I und II | hängt dem Opfer ein oder zwei Verbrechen an | sofort |
-| <img src="bilder/ding/379.png" width="32" alt=""> | Starkbier | −1 Stern Nacht und Kampf | 1 |
-| <img src="bilder/ding/381.png" width="32" alt=""> | Schädelbrand | −1 Stern Verhandeln, −2 Rhetorik | 1 |
-| <img src="bilder/ding/556.png" width="32" alt=""> | Pulver des dunklen Verfalls | −35 % Kampf | 2 |
-| <img src="bilder/ding/666.png" width="32" alt=""> | Dornröschenspindel | ein Kandidat zählt bei der Wahl 20 % weniger | nächste Wahl |
-| <img src="bilder/ding/668.png" width="32" alt=""> | Voodoopuppe | viermal 1–2 AP weg | über den Tag |
-| <img src="bilder/ding/375.png" width="32" alt=""> | Krötenschleim | kann den Hausherrn krank machen | 3 h |
-| <img src="bilder/ding/376.png" width="32" alt=""> | Unkendung | halbiert die Arbeit, Angestellte gehen heim | 3 h |
-| <img src="bilder/ding/665.png" width="32" alt=""> | Hypnosependel | öffnet geschlossene Betriebe und gesperrte Lagerplätze | 90 min |
+| <img src="bilder/ding/361.png" width="64" alt=""> | Haßtirade | zwei Personen sinken beieinander um 40 Punkte | sofort |
+| <img src="bilder/ding/365.png" width="64" alt=""> | Blume der Zwietracht | zwei Personen sinken beieinander um 25 Punkte | sofort |
+| <img src="bilder/ding/362.png" width="64" alt=""> | Brief aus Rom | das Opfer sinkt bei drei Amtsträgern um 20 Punkte | sofort |
+| <img src="bilder/ding/555.png" width="64" alt=""> | Hexerdokument I und II | hängt dem Opfer ein oder zwei Verbrechen an | sofort |
+| <img src="bilder/ding/379.png" width="64" alt=""> | Starkbier | −1 Stern Nacht und Kampf | 1 |
+| <img src="bilder/ding/381.png" width="64" alt=""> | Schädelbrand | −1 Stern Verhandeln, −2 Rhetorik | 1 |
+| <img src="bilder/ding/556.png" width="64" alt=""> | Pulver des dunklen Verfalls | −35 % Kampf | 2 |
+| <img src="bilder/ding/666.png" width="64" alt=""> | Dornröschenspindel | ein Kandidat zählt bei der Wahl 20 % weniger | nächste Wahl |
+| <img src="bilder/ding/668.png" width="64" alt=""> | Voodoopuppe | viermal 1–2 AP weg | über den Tag |
+| <img src="bilder/ding/375.png" width="64" alt=""> | Krötenschleim | kann den Hausherrn krank machen | 3 h |
+| <img src="bilder/ding/376.png" width="64" alt=""> | Unkendung | halbiert die Arbeit, Angestellte gehen heim | 3 h |
+| <img src="bilder/ding/665.png" width="64" alt=""> | Hypnosependel | öffnet geschlossene Betriebe und gesperrte Lagerplätze | 90 min |
 
 ## Waffen
 
@@ -95,23 +95,23 @@ Heiligen-Duft und warme Socken haben im Original keine Wirkung.
 
 Gebräue macht nur der [persönliche Alchimist](#der-persönliche-alchimist) im Domizil. Zutaten stehen [hier](tabellen/waren.md#gebräue-des-alchimisten).
 
-|  | Gebräu | Wirkung | Runden |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Gebräu | Wirkung | Runden |
 | --- | --- | --- | ---: |
-| <img src="bilder/ding/696.png" width="32" alt=""> | Traumgift | Opfer verliert am nächsten Morgen 3 AP | sofort |
-| <img src="bilder/ding/706.png" width="32" alt=""> | Lähmungsgift | Opfer verliert am nächsten Morgen 8 AP | sofort |
-| <img src="bilder/ding/705.png" width="32" alt=""> | Schlaftrunk | kostet 3 AP und bringt am nächsten Morgen 6 | 1 |
-| <img src="bilder/ding/697.png" width="32" alt=""> | Waffengift | eure Leute schlagen ein Viertel größere Wunden | 1 |
-| <img src="bilder/ding/698.png" width="32" alt=""> | Arbeitsfreude | alle eure Betriebe arbeiten 25 % schneller | 1 |
-| <img src="bilder/ding/699.png" width="32" alt=""> | Vergeßlichkeit | Opfer verliert für immer einen halben Stern eines Talents | sofort |
-| <img src="bilder/ding/700.png" width="32" alt=""> | Berserkerwut | Arbeiter eines Betriebs verlieren 10–30 % Gesundheit und mögen ihren Herrn weniger | sofort |
-| <img src="bilder/ding/701.png" width="32" alt=""> | Fäulnis | jede Ware im Lager verliert 10–30 % | sofort |
-| <img src="bilder/ding/702.png" width="32" alt=""> | Willfährigkeit | ihr zählt bei Amtswahlen 20 % mehr | 1 |
-| <img src="bilder/ding/703.png" width="32" alt=""> | Blinde Eifersucht | Opfer sinkt bei drei Amtsträgern, im Original steigt es | sofort |
-| <img src="bilder/ding/704.png" width="32" alt=""> | Manipulation | Schläger kehren um, Sabotage misslingt | 2 |
-| <img src="bilder/ding/707.png" width="32" alt=""> | Angstgift | sperrt das Opfer | sofort |
-| <img src="bilder/ding/708.png" width="32" alt=""> | Antidot | schützt vor Gift, halbiert Abzüge auf Talente | 2 |
-| <img src="bilder/ding/709.png" width="32" alt=""> | Magische Tinte | verdoppelt Gedicht, Pamphlet, Haßtirade, Brief und Hexerdokumente | 2 |
-| <img src="bilder/ding/710.png" width="32" alt=""> | Trunk des siebten Sinns | halber Preis beim Ablass | 1 |
+| <img src="bilder/ding/696.png" width="64" alt=""> | Traumgift | Opfer verliert am nächsten Morgen 3 AP | sofort |
+| <img src="bilder/ding/706.png" width="64" alt=""> | Lähmungsgift | Opfer verliert am nächsten Morgen 8 AP | sofort |
+| <img src="bilder/ding/705.png" width="64" alt=""> | Schlaftrunk | kostet 3 AP und bringt am nächsten Morgen 6 | 1 |
+| <img src="bilder/ding/697.png" width="64" alt=""> | Waffengift | eure Leute schlagen ein Viertel größere Wunden | 1 |
+| <img src="bilder/ding/698.png" width="64" alt=""> | Arbeitsfreude | alle eure Betriebe arbeiten 25 % schneller | 1 |
+| <img src="bilder/ding/699.png" width="64" alt=""> | Vergeßlichkeit | Opfer verliert für immer einen halben Stern eines Talents | sofort |
+| <img src="bilder/ding/700.png" width="64" alt=""> | Berserkerwut | Arbeiter eines Betriebs verlieren 10–30 % Gesundheit und mögen ihren Herrn weniger | sofort |
+| <img src="bilder/ding/701.png" width="64" alt=""> | Fäulnis | jede Ware im Lager verliert 10–30 % | sofort |
+| <img src="bilder/ding/702.png" width="64" alt=""> | Willfährigkeit | ihr zählt bei Amtswahlen 20 % mehr | 1 |
+| <img src="bilder/ding/703.png" width="64" alt=""> | Blinde Eifersucht | Opfer sinkt bei drei Amtsträgern, im Original steigt es | sofort |
+| <img src="bilder/ding/704.png" width="64" alt=""> | Manipulation | Schläger kehren um, Sabotage misslingt | 2 |
+| <img src="bilder/ding/707.png" width="64" alt=""> | Angstgift | sperrt das Opfer | sofort |
+| <img src="bilder/ding/708.png" width="64" alt=""> | Antidot | schützt vor Gift, halbiert Abzüge auf Talente | 2 |
+| <img src="bilder/ding/709.png" width="64" alt=""> | Magische Tinte | verdoppelt Gedicht, Pamphlet, Haßtirade, Brief und Hexerdokumente | 2 |
+| <img src="bilder/ding/710.png" width="64" alt=""> | Trunk des siebten Sinns | halber Preis beim Ablass | 1 |
 
 Schlaftrunk bringt also drei Punkte Gewinn.
 

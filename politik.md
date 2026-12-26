@@ -4,17 +4,17 @@
 
 ## Ämter
 
-| | Kammer | Stufe 1–3 | Stufe 4 | Stufe 5 | Stufe 6 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kammer | Stufe 1–3 | Stufe 4 | Stufe 5 | Stufe 6 |
 | --- | --- | --- | --- | --- | --- |
-| <img src="bilder/kammer/1.png" width="32" alt=""> | Stadtdiener | Stadtdiener, Stadtschreiber, Ratsassistent | | | |
-| <img src="bilder/kammer/6.png" width="32" alt=""> | Stadtschergen | Nachtwächter, Gardist, Fechtmeister | | | |
-| <img src="bilder/kammer/2.png" width="32" alt=""> | Informanten | Spitzel, Denunziant, Ratsinformant | | | |
-| <img src="bilder/kammer/7.png" width="32" alt=""> | Stadtrat | | Baumeister, Pachtmeister, Zollmeister | Richter, Kämmerer | Bürgermeister |
-| <img src="bilder/kammer/3.png" width="32" alt=""> | Kirchliche Ebene | | Steuereintreiber, Kerkermeister, Diakon | Präfekt, Inquisitor | Bischof |
+| <img src="bilder/kammer/1.png" width="64" alt=""> | Stadtdiener | Stadtdiener, Stadtschreiber, Ratsassistent | | | |
+| <img src="bilder/kammer/6.png" width="64" alt=""> | Stadtschergen | Nachtwächter, Gardist, Fechtmeister | | | |
+| <img src="bilder/kammer/2.png" width="64" alt=""> | Informanten | Spitzel, Denunziant, Ratsinformant | | | |
+| <img src="bilder/kammer/7.png" width="64" alt=""> | Stadtrat | | Baumeister, Pachtmeister, Zollmeister | Richter, Kämmerer | Bürgermeister |
+| <img src="bilder/kammer/3.png" width="64" alt=""> | Kirchliche Ebene | | Steuereintreiber, Kerkermeister, Diakon | Präfekt, Inquisitor | Bischof |
 
-| | Kammer | Stufe 7 | Stufe 8 | Stufe 9 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Kammer | Stufe 7 | Stufe 8 | Stufe 9 |
 | --- | --- | --- | --- | --- |
-| <img src="bilder/kammer/4.png" width="32" alt=""> | Landesebene | Geheimrat, Obrist, Großinquisitor | Hofrat, Erzbischof | Landesherr |
+| <img src="bilder/kammer/4.png" width="64" alt=""> | Landesebene | Geheimrat, Obrist, Großinquisitor | Hofrat, Erzbischof | Landesherr |
 
 | Stufe | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

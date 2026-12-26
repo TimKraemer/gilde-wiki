@@ -102,13 +102,13 @@ Nach dem Bürgerrecht steigt ihr höchstens einen Titel je Jahr. Mit dem Titel w
 
 ## Wohnsitz
 
-| | Haus | Neubau | Bauzeit | ab |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Haus | Neubau | Bauzeit | ab |
 | --- | --- | ---: | ---: | --- |
-| <img src="bilder/haus/4.png" width="48" alt=""> | Haus | 6.175 | 2 | jedem Titel |
-| <img src="bilder/haus/5.png" width="48" alt=""> | Bürgerhaus | 12.175 | 4 | Patrizier |
-| <img src="bilder/haus/6.png" width="48" alt=""> | Villa | 32.875 | 6 | Edelmann |
-| <img src="bilder/haus/7.png" width="48" alt=""> | Palazzo | 51.175 | 8 | Freiherr |
-| <img src="bilder/haus/84.png" width="32" alt=""> <img src="bilder/haus/85.png" width="32" alt=""> <img src="bilder/haus/86.png" width="32" alt=""> | Statue klein / mittel / groß | 12.300 / 24.300 / 48.300 | 1 / 2 / 4 | |
+| <img src="bilder/haus/4.png" width="96" alt=""> | Haus | 6.175 | 2 | jedem Titel |
+| <img src="bilder/haus/5.png" width="96" alt=""> | Bürgerhaus | 12.175 | 4 | Patrizier |
+| <img src="bilder/haus/6.png" width="96" alt=""> | Villa | 32.875 | 6 | Edelmann |
+| <img src="bilder/haus/7.png" width="96" alt=""> | Palazzo | 51.175 | 8 | Freiherr |
+| <img src="bilder/haus/84.png" width="64" alt=""> <img src="bilder/haus/85.png" width="64" alt=""> <img src="bilder/haus/86.png" width="64" alt=""> | Statue klein / mittel / groß | 12.300 / 24.300 / 48.300 | 1 / 2 / 4 | |
 
 Bauzeit in Runden, Preise bei normalem Baupreis. Das Domizil des Add-ons mit Burg und Schloss steht unter [Kampf und Kanone](kampf.md#domizil).
 

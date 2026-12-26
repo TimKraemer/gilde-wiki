@@ -20,18 +20,18 @@ Der Beruf färbt auf eure Gunst bei den Amtsträgern ab. Gardisten sind überall
 
 Schmied, Tischler, Steinmetz, Parfümeur, Alchimist und Schneider kaufen Zutaten, stellen Waren her und verkaufen sie. Unterschiede liegen in den [Waren](tabellen/waren.md) und der Zahl der [Plätze](wirtschaft.md#personal). Schmiede, Tischler, Steinmetze und Parfümeure können eine [Zunft](politik.md#zunfthaus) bekommen.
 
-| | Beruf | Betriebe der Stufen 1, 2 und 3 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Beruf | Betriebe der Stufen 1, 2 und 3 |
 | --- | --- | --- |
-| <img src="bilder/beruf/6.png" width="32" alt=""> | Schmied | <img src="bilder/haus/41.png" width="48" alt=""> <img src="bilder/haus/42.png" width="48" alt=""> <img src="bilder/haus/43.png" width="48" alt=""> Gießerei, Schmiede, Goldschmiede |
-| <img src="bilder/beruf/7.png" width="32" alt=""> | Tischler | <img src="bilder/haus/50.png" width="48" alt=""> <img src="bilder/haus/51.png" width="48" alt=""> <img src="bilder/haus/52.png" width="48" alt=""> Tischlerei, Drechslerei, Sägewerk |
-| <img src="bilder/beruf/8.png" width="32" alt=""> | Steinmetz | <img src="bilder/haus/47.png" width="48" alt=""> <img src="bilder/haus/48.png" width="48" alt=""> <img src="bilder/haus/49.png" width="48" alt=""> Maurerei, Steinschneiderei, Steinmetzhütte |
-| <img src="bilder/beruf/10.png" width="32" alt=""> | Parfümeur | <img src="bilder/haus/33.png" width="48" alt=""> <img src="bilder/haus/34.png" width="48" alt=""> <img src="bilder/haus/35.png" width="48" alt=""> Siederei, Duftwerkstatt, Parfumerie |
-| <img src="bilder/beruf/11.png" width="32" alt=""> | Alchimist | <img src="bilder/haus/23.png" width="48" alt=""> <img src="bilder/haus/24.png" width="48" alt=""> <img src="bilder/haus/25.png" width="48" alt=""> Tinkturei, Kräuterladen, Alchimistenstube |
-| <img src="bilder/beruf/22.png" width="32" alt=""> | Schneider | <img src="bilder/haus/81.png" width="48" alt=""> <img src="bilder/haus/82.png" width="48" alt=""> <img src="bilder/haus/83.png" width="48" alt=""> Nähstube, Schneiderei, Gewandschneiderei |
+| <img src="bilder/beruf/6.png" width="96" alt=""> | Schmied | <img src="bilder/haus/41.png" width="96" alt=""> <img src="bilder/haus/42.png" width="96" alt=""> <img src="bilder/haus/43.png" width="96" alt=""> Gießerei, Schmiede, Goldschmiede |
+| <img src="bilder/beruf/7.png" width="96" alt=""> | Tischler | <img src="bilder/haus/50.png" width="96" alt=""> <img src="bilder/haus/51.png" width="96" alt=""> <img src="bilder/haus/52.png" width="96" alt=""> Tischlerei, Drechslerei, Sägewerk |
+| <img src="bilder/beruf/8.png" width="96" alt=""> | Steinmetz | <img src="bilder/haus/47.png" width="96" alt=""> <img src="bilder/haus/48.png" width="96" alt=""> <img src="bilder/haus/49.png" width="96" alt=""> Maurerei, Steinschneiderei, Steinmetzhütte |
+| <img src="bilder/beruf/10.png" width="96" alt=""> | Parfümeur | <img src="bilder/haus/33.png" width="96" alt=""> <img src="bilder/haus/34.png" width="96" alt=""> <img src="bilder/haus/35.png" width="96" alt=""> Siederei, Duftwerkstatt, Parfumerie |
+| <img src="bilder/beruf/11.png" width="96" alt=""> | Alchimist | <img src="bilder/haus/23.png" width="96" alt=""> <img src="bilder/haus/24.png" width="96" alt=""> <img src="bilder/haus/25.png" width="96" alt=""> Tinkturei, Kräuterladen, Alchimistenstube |
+| <img src="bilder/beruf/22.png" width="96" alt=""> | Schneider | <img src="bilder/haus/81.png" width="96" alt=""> <img src="bilder/haus/82.png" width="96" alt=""> <img src="bilder/haus/83.png" width="96" alt=""> Nähstube, Schneiderei, Gewandschneiderei |
 
 ## Prediger
 
-<img src="bilder/beruf/9.png" width="48" alt=""> <img src="bilder/haus/20.png" width="48" alt=""> <img src="bilder/haus/21.png" width="48" alt=""> <img src="bilder/haus/22.png" width="48" alt="">
+<img src="bilder/beruf/9.png" width="96" alt=""> <img src="bilder/haus/20.png" width="96" alt=""> <img src="bilder/haus/21.png" width="96" alt=""> <img src="bilder/haus/22.png" width="96" alt="">
 
 Der Prediger schreibt Bücher und Briefe und hat eigene Maßnahmen.
 
@@ -45,7 +45,7 @@ Der Prediger schreibt Bücher und Briefe und hat eigene Maßnahmen.
 
 ## Totengräber
 
-<img src="bilder/beruf/19.png" width="48" alt=""> <img src="bilder/haus/72.png" width="48" alt=""> <img src="bilder/haus/73.png" width="48" alt=""> <img src="bilder/haus/74.png" width="48" alt="">
+<img src="bilder/beruf/19.png" width="96" alt=""> <img src="bilder/haus/72.png" width="96" alt=""> <img src="bilder/haus/73.png" width="96" alt=""> <img src="bilder/haus/74.png" width="96" alt="">
 
 **Gräber vermieten** für zehn Jahre. Der Preis richtet sich nach dem Vermögen des Mieters.
 
@@ -78,7 +78,7 @@ Weitere Maßnahmen kosten 4 AP und sind strafbar, wenn Hexerei oder Nekromantie 
 
 ## Wirt
 
-<img src="bilder/beruf/12.png" width="48" alt=""> <img src="bilder/haus/53.png" width="48" alt=""> <img src="bilder/haus/54.png" width="48" alt=""> <img src="bilder/haus/55.png" width="48" alt="">
+<img src="bilder/beruf/12.png" width="96" alt=""> <img src="bilder/haus/53.png" width="96" alt=""> <img src="bilder/haus/54.png" width="96" alt=""> <img src="bilder/haus/55.png" width="96" alt="">
 
 **Schenke.** Um 22:30 und 22:45 Uhr kaufen die Gäste zum anderthalbfachen Marktpreis, jeder höchstens einmal am Abend. Verkauft wird nur, was im Lagerraum des Wirtshauses liegt.
 
@@ -96,7 +96,7 @@ Bei Nacht und Nebel bessert eure Würfel nach, Verhandeln lenkt den nächsten Wu
 
 ## Gaukler
 
-<img src="bilder/beruf/21.png" width="48" alt=""> <img src="bilder/haus/78.png" width="48" alt=""> <img src="bilder/haus/79.png" width="48" alt=""> <img src="bilder/haus/80.png" width="48" alt="">
+<img src="bilder/beruf/21.png" width="96" alt=""> <img src="bilder/haus/78.png" width="96" alt=""> <img src="bilder/haus/79.png" width="96" alt=""> <img src="bilder/haus/80.png" width="96" alt="">
 
 **Betteln**, vier Stunden mit bis zu vier Leuten. Je Auftritt und Gaukler kommen 25 bis 100 Taler herein, bei vollem Talent Nacht und Nebel des Meisters 100 bis 175. Einrichtung zum Betteln erhöht das auf bis zu 225 % und bringt Fundstücke.
 
@@ -131,7 +131,7 @@ Am Anfang beherrscht die Wahrsagerin die ersten beiden. Vier Stücke der Einrich
 
 ## Händler
 
-<img src="bilder/beruf/41.png" width="48" alt=""> <img src="bilder/haus/26.png" width="48" alt=""> <img src="bilder/haus/27.png" width="48" alt=""> <img src="bilder/haus/28.png" width="48" alt="">
+<img src="bilder/beruf/41.png" width="96" alt=""> <img src="bilder/haus/26.png" width="96" alt=""> <img src="bilder/haus/27.png" width="96" alt=""> <img src="bilder/haus/28.png" width="96" alt="">
 
 Der Händler verdient am Preisunterschied zwischen den Städten. Der Pferdekarren trägt 75 Stück in höchstens drei Waren und kommt am selben Tag an. Die Preise anderswo liegen zwischen 25 und 300 % des Grundpreises und reagieren auf eure Lieferungen.
 
@@ -154,7 +154,7 @@ Eine Ware ist dort vier bis fünf Runden zu haben und dann ebenso lange nicht. P
 
 ## Geldleiher
 
-<img src="bilder/beruf/42.png" width="48" alt=""> <img src="bilder/haus/14.png" width="48" alt=""> <img src="bilder/haus/15.png" width="48" alt=""> <img src="bilder/haus/16.png" width="48" alt="">
+<img src="bilder/beruf/42.png" width="96" alt=""> <img src="bilder/haus/14.png" width="96" alt=""> <img src="bilder/haus/15.png" width="96" alt=""> <img src="bilder/haus/16.png" width="96" alt="">
 
 Ihr legt Geld in die Kasse des Hauses und stellt den Zins auf 5 bis 40 %. Computerfiguren achten nicht auf den Zins, sie suchen das Haus zufällig aus. Über dem gesetzlichen Höchstzins, am Anfang 16 %, ist jeder Kredit aber Wucher und strafbar. Mit neun laufenden Krediten macht ein Haus keine Angebote mehr. Verloren ist die Summe, wenn der Schuldner stirbt oder zu wenig zum Pfänden hat.
 
@@ -162,7 +162,7 @@ Die Gebühr für den Geldwechsel liegt zwischen 3 und 15 %.
 
 ## Gardist
 
-<img src="bilder/beruf/43.png" width="48" alt=""> <img src="bilder/haus/44.png" width="48" alt=""> <img src="bilder/haus/45.png" width="48" alt=""> <img src="bilder/haus/46.png" width="48" alt="">
+<img src="bilder/beruf/43.png" width="96" alt=""> <img src="bilder/haus/44.png" width="96" alt=""> <img src="bilder/haus/45.png" width="96" alt=""> <img src="bilder/haus/46.png" width="96" alt="">
 
 **Streife** mit bis zu vier Söldnern, acht Stunden um ein Zielgebäude. Steht ein Söldner nah genug, scheitern dort Einbruch, Raubüberfall, Sabotage und Prügel sicher. Bei Einbruch und Überfall zahlt der Auftraggeber euch 550 bis 749 Taler. Taschendiebe und Straßenräuber stört sie nicht.
 
@@ -178,7 +178,7 @@ Die Gebühr für den Geldwechsel liegt zwischen 3 und 15 %.
 
 ## Dieb
 
-<img src="bilder/beruf/44.png" width="48" alt=""> <img src="bilder/haus/11.png" width="48" alt=""> <img src="bilder/haus/12.png" width="48" alt=""> <img src="bilder/haus/13.png" width="48" alt="">
+<img src="bilder/beruf/44.png" width="96" alt=""> <img src="bilder/haus/11.png" width="96" alt=""> <img src="bilder/haus/12.png" width="96" alt=""> <img src="bilder/haus/13.png" width="96" alt="">
 
 **Taschendiebstahl** mit bis zu sechs Dieben, acht Stunden, 3 bis 6 Griffe je Dieb, ohne Risiko.
 
@@ -194,7 +194,7 @@ Die Gebühr für den Geldwechsel liegt zwischen 3 und 15 %.
 
 ## Räuber
 
-<img src="bilder/beruf/45.png" width="48" alt=""> <img src="bilder/haus/39.png" width="48" alt="">
+<img src="bilder/beruf/45.png" width="96" alt=""> <img src="bilder/haus/39.png" width="96" alt="">
 
 **Raubüberfall auf ein Gebäude.** Er gelingt immer, außer eine Streife ist in der Nähe oder das Haus zahlt Schutzgeld. Beute sind 2,45 % des Vermögens bei Wohnhäusern und 1,05 % bei Betrieben, höchstens 1.568 und 672 Taler.
 
